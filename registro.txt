@@ -1,1 +1,4 @@
 Comit 1 inicio
+
+
+Cambio realizado de forma externa al repositorio local
